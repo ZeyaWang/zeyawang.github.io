@@ -95,7 +95,7 @@ My research interests encompass methodological studies for machine learning, sta
 
 ### Program Committee Members or Reviewers for:
 * Journals
-  * <ins>Statistics</ins>: Statistica Sinica, Annals of Applied Statistics, Journal of the Royal Statistical Society: Series C, Journal of Applied Statistics, Journal of Educational and Behavioral Statistics, Communications in Statistics, Chemometrics and Intelligent Laboratory Systems
+  * <ins>Statistics</ins>: Journal of the American Statistical Association, Statistica Sinica, Annals of Applied Statistics, Journal of the Royal Statistical Society: Series C, Journal of Applied Statistics, Journal of Educational and Behavioral Statistics, Communications in Statistics, Chemometrics and Intelligent Laboratory Systems
   * <ins>Machine Learning & AI</ins>: Journal of Machine Learning Research, Artificial Intelligence Review, Knowledge and Information Systems, Information Sciences, IEEE Transactions on Cybernetics, IEEE Transactions on Signal Processing, Neurocomputing, Engineering Applications of Artificial Intelligence, Image and Vision Computing, Signal Image and Video Processing, Journal of Network and Computer Applications, Journal of Supercomputing, PeerJ Computer Science
   * <ins>Bioinformatics & Biomedical</ins>: eLife, BMC Genomics, Mathematical Biosciences, Computational Biology and Chemistry, Computers in Biology and Medicine, Computer Methods and Programs in Biomedicine, Biomedical Signal Processing & Control, Journal of Digital Imaging
   * <ins>Multidisciplinary</ins>: Scientific Reports, PLOS One, Journal of Cleaner Production
